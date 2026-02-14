@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="^8Bq^=?=AbKPsBa)n}}m">DiceValue</variable><variable id="Fjq}d~|X_M4*Jg1`CsvZ">list</variable></variables><block type="function_definition" id="Bo[SeX|FP7}?vV7JEcXr" x="241" y="53"><mutation name="RollDice" functionid="ud%z0BqfLVf0UzZ`.%!F"></mutation><field name="function_name">RollDice</field><statement name="STACK"><block type="device_show_number" id="gN3uXH|Gh%fZmU0G5YH("><value name="number"><shadow type="math_number" id="HxR7Zm[,@7LGUDMvZ}-c"><field name="NUM">0</field></shadow></value></block></statement></block><block type="pxt-on-start" id="[`c#(|}J7@js+7hT)[CW" x="50" y="71"><statement name="HANDLER"><block type="device_show_number" id="D}*+d.+]TVX_Z.ImM=}$"><value name="number"><shadow type="math_number" id="dU7?032Y^^+[iuBnoxSW"><field name="NUM">0</field></shadow></value></block></statement></block><block type="device_gesture_event" id="M*6(,-SH)(dPt+[NU(=N" x="50" y="212"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="variables_set" id="fUlNp}vwLk/kgi$(JOTp"><field name="VAR" id="^8Bq^=?=AbKPsBa)n}}m">DiceValue</field><value name="VALUE"><shadow type="math_number" id="onsBDm#XO#h963OeCMgP"><field name="NUM">0</field></shadow><block type="device_random" id=")j6IJe{CQr!KEcC@S?6P"><value name="min"><shadow type="math_number" id="_PlbsM*yU-ZEYOX,4p+u"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="GytH]t;vUg5*fA65uC0R"><field name="NUM">6</field></shadow></value></block></value><next><block type="device_show_number" id="w4Pu#;-Jvn@(Y3kRYVb~"><value name="number"><shadow type="math_number" id="+#n(}a4N_hUD}YhJzAsG"><field name="NUM">0</field></shadow><block type="variables_get" id="5n(X^90o9iRs[lI0skI)"><field name="VAR" id="^8Bq^=?=AbKPsBa)n}}m">DiceValue</field></block></value></block></next></block></statement></block><block type="function_definition" id="vQOs.3]r(Q_MZ`pR9jgN" x="50" y="400"><mutation name="SetDicePattern" functionid="a;XHZ`29z;Aw:1/[*?EU"></mutation><field name="function_name">SetDicePattern</field><statement name="STACK"><block type="variables_set" id="}hM9i=?s3FMo,Bv2;PlF"><field name="VAR" id="Fjq}d~|X_M4*Jg1`CsvZ">list</field><value name="VALUE"><block type="lists_create_with" id="*:mVk4id`x8DmEgRkzB-" inline="false"><mutation items="6" horizontalafter="3"></mutation><value name="ADD0"><shadow type="math_number" id="wVrXj$[.5DD2..@-9/DD"><field name="NUM">0</field></shadow><block type="device_build_image" id="qeI}r)ZRj*p2XEN?e@9H"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD1"><shadow type="math_number" id="pWNXe}Pfm,Q;I*g~!J]O"><field name="NUM">1</field></shadow><block type="device_build_image" id="($P[J0w2Zcz(E9rr?/g*"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . . . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD2"><shadow type="math_number" id="=o?{a8-y#iGhIY8#;cq6"><field name="NUM">0</field></shadow><block type="device_build_image" id="i~|TT@`rBQU$8%Y]EUGE"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . # . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD3"><shadow type="math_number" id="`0VNAmn[7hd9%TY!5XG["><field name="NUM">0</field></shadow><block type="device_build_image" id="WM[LpWa#Aw.|]zdGZ6n]"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD4"><shadow type="math_number" id="^_hEmiZk1Mihv$7rWKoV"><field name="NUM">0</field></shadow><block type="device_build_image" id="5pK*s{$~[LJXeYJtmYN,"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD5"><shadow type="math_number" id="X0*/~PN:j5bg1_7?YA4Y"><field name="NUM">0</field></shadow><block type="device_build_image" id="j%ZGS~*FHM|s!N11|T~,"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # . # . 
+        . # . # . 
+        . . . . .
+        `</field></block></value></block></value></block></statement></block></xml>
